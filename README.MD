@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> Deprecated. You can now use the built-in node stream/consumers API.
+
 # Stream collect
 
 [![npm version](https://badge.fury.io/js/stream-collect.svg)](http://badge.fury.io/js/stream-collect)
